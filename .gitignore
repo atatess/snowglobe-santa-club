@@ -1,0 +1,13 @@
+node_modules
+.next
+.vercel
+.env*
+lib/index-html.js
+public/*.woff2
+public/*.js
+public/*.txt
+
+public/*.png
+
+!public/sw.js
+.DS_Store

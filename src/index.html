@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Snowglobe">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<script>window.addEventListener('beforeinstallprompt',function(event){event.preventDefault();window.snowInstall=event;window.dispatchEvent(new Event('snowinstallready'))})</script>
+<title>Snowglobe • Secret Santa</title>
+<meta name="theme-color" content="#09193f">
+<meta name="description" content="Invite your friends, share wishlists and unwrap a secret name in your very own winter wonderland.">
+<link rel="icon" href="/mark.svg"><link rel="preload" as="font" href="/lilita-one-latin-400-normal.woff2" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css"><script type="module" src="/app.js"></script><link rel="modulepreload" href="/globe.js">
+</head>
+<body>
+<div id="world" aria-hidden="true"><canvas id="sky"></canvas><canvas id="snow"></canvas></div>
+<div id="home">
+ <header>
+  <a href="/" class="brand"><img src="/mark.svg" width="45" height="45" alt="">Snowglobe</a>
+  <nav id="nav"></nav>
+ </header>
+ <main>
+  <section id="hero">
+   <h1 aria-label="Secret Santa">
+    <span class="secret">Secret</span><span class="santa">Santa</span>
+    <svg class="sparkles" viewBox="0 0 440 240" aria-hidden="true"><defs><path id="shine" d="M0-21C3-5 4-3 16 0 4 3 3 5 0 21-3 5-4 3-16 0-4-3-3-5 0-21"/></defs><g fill="#ffce57"><use href="#shine" transform="translate(5 36) rotate(-7) scale(.82)"/><use href="#shine" transform="translate(421 161) rotate(9)"/><use href="#shine" transform="translate(441 132) scale(.43)"/></g></svg>
+   </h1>
+   <p id="intro"></p>
+   <div id="actions"></div>
+  </section>
+  <div id="stage">
+    <button id="spin" aria-label="Shake the snow globe"><img src="/mark.svg" alt="" id="fallback"><canvas id="globe"></canvas></button>
+    <button type="button" id="hint"><span>Shake me!</span><svg viewBox="0 0 72 45" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M68 40Q35 51 11 7m-5 17L9 4l19 7"/></svg></button>
+  </div>
+ </main>
+ <div id="saved"></div>
+</div>
+<div id="resuming" role="status" hidden></div>
+<div id="groupHome" hidden></div>
+<dialog id="sheet" aria-labelledby="heading"><section id="inside"></section></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<canvas id="confetti" aria-hidden="true"></canvas>
+</body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "id": "/",
+  "name": "Snowglobe • Secret Santa",
+  "short_name": "Snowglobe",
+  "description": "Secret Santa with friends. Draw names, share wishlists and send secret notes.",
+  "scope": "/",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#09193f",
+  "theme_color": "#09193f",
+  "categories": ["social", "entertainment"],
+  "icons": [
+    {"src":"/app-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"/app-512.png","sizes":"512x512","type":"image/png","purpose":"any"},
+    {"src":"/maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+  ]
+}
